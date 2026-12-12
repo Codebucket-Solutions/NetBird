@@ -2,12 +2,12 @@
   "schema_version": 1,
   "repository": "netbirdio/netbird",
   "clone_url": "https://github.com/netbirdio/netbird.git",
-  "release_tag": "v0.80.0",
-  "tag_object_sha": "dbd5923a0acfc3110f2174225c9fede2e7e3a2bb",
-  "commit_sha": "fca64287cf51a85552a41b022013abbfdb335452",
+  "release_tag": "v0.85.0",
+  "tag_object_sha": "3bd47cb0561a26d07f4fda281a0cbe61b1b6847b",
+  "commit_sha": "1cbd780bbed539a0e8bd2f62b201110f9f81ba8c",
   "commit_verified": true,
   "commit_verification_reason": "valid",
-  "release_url": "https://github.com/netbirdio/netbird/releases/tag/v0.80.0",
-  "release_published_at": "2026-10-01T16:08:09Z",
-  "locked_at": "2026-10-02T03:35:37Z"
+  "release_url": "https://github.com/netbirdio/netbird/releases/tag/v0.85.0",
+  "release_published_at": "2026-12-07T19:39:20Z",
+  "locked_at": "2026-12-12T03:28:49Z"
 }
